@@ -1,0 +1,2 @@
+# ezamu.website
+index.html
